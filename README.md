@@ -5,12 +5,12 @@
 <h1 align="center">Steinway App</h1>
 
 <p align="center">
-  A convenient, fast, and comfortable pdf viewer app made with sincere soul :)<br>
+  A convenient, fast, and comfortable document viewer app made with sincere soul :)<br>
   
 </p>
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dart,flutter" alt="C++" width="85">
+    <img src="https://skillicons.dev/icons?i=dart,flutter" alt="C++" width="115">
   </a>
 </p>
